@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Test / cache
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local secrets / runtime
+.env
+.env.*
+*.log
+/tmp/
+
+# Claude Code local overrides (may contain personal permissions)
+.claude/settings.local.json
